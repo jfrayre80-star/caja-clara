@@ -45,6 +45,20 @@ No hace falta instalar Node.js: la carpeta **`runtime/node.exe`** ya incluye el 
 
 > Deja abierta la ventana negra mientras uses la app. Para cerrar, presiona `Ctrl + C` o cierra esa ventana.
 
+### Desde el código fuente (GitHub)
+
+El repositorio incluye el código, pero no los binarios pesados (`runtime/node.exe`, `dist/` ni el ZIP portable). Para correrlo desde el código:
+
+```bat
+git clone https://github.com/jfrayre80-star/caja-clara.git
+cd caja-clara
+npm install
+npm run build
+iniciar.bat
+```
+
+Si ya tienes Node.js instalado, también puedes usar `npm start` después del build.
+
 ### Si ya estaba abierta
 Si ejecutas `iniciar.bat` otra vez, detecta la instancia existente y abre el navegador. No cambia de puerto para conservar tus datos.
 
