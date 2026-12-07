@@ -1,0 +1,26 @@
+CAJA CLARA - COMO ABRIRLA E INSTALAR IA
+========================================
+
+1. Para abrir normal: haz doble clic en  iniciar.bat
+2. Para instalar IA automática (Ollama + modelo): haz doble clic en  instalar-todo.bat
+3. Si Windows pregunta algo, elige "Ejecutar de todas formas".
+4. Deja la ventana negra abierta mientras usas la app.
+
+Para cerrar: cierra la ventana negra (o presiona Ctrl + C).
+
+NO necesitas instalar Node ni ninguna dependencia.
+Tus datos se guardan en ESTA computadora y en ESTE navegador.
+
+IDIOMA DEL RESUMEN Y VOZ:
+- En la app, ve a Ajustes -> Voz -> Idioma del resumen y la voz.
+- Puedes elegir entre Español, Inglés o Portugués.
+- Si la voz sale en inglés, instala una voz en español con: instalar-voz.bat
+  (o en Windows: Configuración -> Hora e idioma -> Voz / Agregar voces).
+
+IMPORTANTE:
+- Abre siempre la app desde iniciar.bat (o instalar-todo.bat).
+- No cambies el puerto 4173: ahí viven tus datos guardados.
+- Para respaldar: Ajustes -> Datos y respaldo -> Exportar respaldo.
+
+La app funciona con o sin Ollama (cuenta con lectura local inteligente).
+Más detalle en README.md
